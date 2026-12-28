@@ -1,0 +1,51 @@
+Component_ID,System_Platform,Component_Category,Supplier_Country,Supplier_Tier,Lead_Time_Days,Unit_Cost_USD,Geopolitical_Risk_Score,Single_Source_Flag,Current_Inventory_Months
+SYN-001,Radar,Secure Microcontroller,Germany,Tier-2,114,184.96,3,No,6.1
+SYN-002,Radar,Mixed-Signal ASIC,Taiwan,Tier-2,212,1901.22,10,Yes,3.6
+SYN-003,Electronic Warfare,GaN RF Amplifier,United States,Tier-3,77,2304.28,2,No,11.8
+SYN-004,Communications,Rad-Tolerant Memory,Taiwan,Tier-3,292,498.48,9,No,3.2
+SYN-005,Electronic Warfare,Rad-Tolerant Memory,Malaysia,Tier-2,80,771.06,4,No,9.4
+SYN-006,Unmanned Systems,GaN RF Amplifier,Malaysia,Tier-2,103,1638.92,3,No,8.4
+SYN-007,Space Sensing,MEMS Inertial Sensor,China,Tier-2,210,549.51,10,No,4.6
+SYN-008,Space Sensing,High-Speed ADC/DAC,Israel,Tier-3,199,980.46,5,Yes,6.9
+SYN-009,Unmanned Systems,Power Management IC,Japan,Tier-3,165,133.65,2,No,12.8
+SYN-010,Radar,Rad-Tolerant Memory,United States,Tier-3,91,262.21,1,No,10.4
+SYN-011,Electronic Warfare,MEMS Inertial Sensor,Malaysia,Tier-2,121,701.21,6,No,9.2
+SYN-012,Radar,Advanced Substrate,Taiwan,Tier-3,167,241.8,5,No,10.3
+SYN-013,Space Sensing,Secure Microcontroller,United States,Tier-2,138,282.15,2,No,4.5
+SYN-014,Unmanned Systems,Rad-Tolerant Memory,United States,Tier-2,139,571.25,1,No,9.9
+SYN-015,Communications,High-Speed ADC/DAC,Taiwan,Tier-2,234,578.04,10,Yes,1.2
+SYN-016,Space Sensing,Radiation-Hardened FPGA,Taiwan,Tier-3,335,4207.1,10,No,3.5
+SYN-017,Guidance,High-Speed ADC/DAC,Malaysia,Tier-2,172,1194.04,4,No,9.1
+SYN-018,Unmanned Systems,Specialty Wafer (GaAs/SiC),Israel,Tier-3,78,509.41,4,No,10.9
+SYN-019,Radar,Advanced Substrate,Malaysia,Tier-3,139,251.97,5,No,4.1
+SYN-020,Space Sensing,High-Speed ADC/DAC,China,Tier-2,231,682.54,7,Yes,1.7
+SYN-021,Guidance,Mixed-Signal ASIC,South Korea,Tier-2,82,1322.42,4,No,4.4
+SYN-022,Communications,Power Management IC,Germany,Tier-2,131,25.17,3,No,5.6
+SYN-023,Communications,Power Management IC,Taiwan,Tier-3,49,88.11,6,Yes,8.1
+SYN-024,Guidance,Mixed-Signal ASIC,Taiwan,Tier-2,191,1581.6,5,Yes,12.4
+SYN-025,Space Sensing,GaN RF Amplifier,Taiwan,Tier-2,347,1930.67,7,No,7.9
+SYN-026,Unmanned Systems,Mixed-Signal ASIC,United States,Tier-2,148,2227.28,1,No,4.8
+SYN-027,Unmanned Systems,Secure Microcontroller,Malaysia,Tier-2,122,284.57,3,No,5.0
+SYN-028,Electronic Warfare,Mixed-Signal ASIC,Malaysia,Tier-3,77,1387.92,3,No,11.5
+SYN-029,Guidance,Power Management IC,Taiwan,Tier-2,377,22.51,7,Yes,4.9
+SYN-030,Space Sensing,Mixed-Signal ASIC,United States,Tier-2,87,2033.75,1,No,9.5
+SYN-031,Electronic Warfare,GaN RF Amplifier,Taiwan,Tier-2,311,1595.38,10,Yes,3.2
+SYN-032,Electronic Warfare,Secure Microcontroller,Israel,Tier-2,47,166.95,5,Yes,12.5
+SYN-033,Electronic Warfare,Secure Microcontroller,United States,Tier-2,150,348.16,2,No,7.8
+SYN-034,Guidance,Power Management IC,Taiwan,Tier-3,236,48.18,9,Yes,4.5
+SYN-035,Guidance,Radiation-Hardened FPGA,Taiwan,Tier-2,70,5628.4,5,Yes,13.1
+SYN-036,Unmanned Systems,Rad-Tolerant Memory,Taiwan,Tier-2,197,996.16,5,No,13.9
+SYN-037,Unmanned Systems,Secure Microcontroller,Taiwan,Tier-2,248,73.39,10,Yes,1.1
+SYN-038,Electronic Warfare,Advanced Substrate,Taiwan,Tier-3,400,42.25,9,No,4.0
+SYN-039,Unmanned Systems,Secure Microcontroller,China,Tier-3,273,262.26,10,Yes,6.3
+SYN-040,Guidance,GaN RF Amplifier,Israel,Tier-2,182,1350.92,6,No,13.8
+SYN-041,Space Sensing,Secure Microcontroller,Japan,Tier-3,187,96.79,2,No,11.2
+SYN-042,Unmanned Systems,MEMS Inertial Sensor,South Korea,Tier-2,155,703.31,5,No,6.7
+SYN-043,Radar,Radiation-Hardened FPGA,United States,Tier-3,133,8551.37,1,No,8.0
+SYN-044,Radar,Radiation-Hardened FPGA,South Korea,Tier-2,183,4085.09,4,No,5.1
+SYN-045,Unmanned Systems,High-Speed ADC/DAC,China,Tier-2,370,1197.18,8,No,3.7
+SYN-046,Communications,Power Management IC,United States,Tier-2,118,67.85,2,No,12.0
+SYN-047,Unmanned Systems,High-Speed ADC/DAC,Malaysia,Tier-2,155,1424.04,5,No,12.1
+SYN-048,Guidance,MEMS Inertial Sensor,Israel,Tier-2,186,1246.75,5,Yes,10.1
+SYN-049,Space Sensing,Power Management IC,China,Tier-3,240,69.47,9,No,2.0
+SYN-050,Communications,Power Management IC,United States,Tier-2,148,98.92,1,No,8.1

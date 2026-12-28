@@ -1,0 +1,11 @@
+Rank,Component_ID,System_Platform,Component_Category,Supplier_Country,Supplier_Tier,Lead_Time_Days,Unit_Cost_USD,Geopolitical_Risk_Score,Single_Source_Flag,Current_Inventory_Months,pts_lead,pts_geo,pts_single,pts_inventory,pts_concentration,Program_Delay_Risk_Score
+1,SYN-031,Electronic Warfare,GaN RF Amplifier,Taiwan,Tier-2,311,1595.38,10,Yes,3.2,21.62,25.0,20.0,11.0,10.0,87.62
+2,SYN-037,Unmanned Systems,Secure Microcontroller,Taiwan,Tier-2,248,73.39,10,Yes,1.1,16.77,25.0,20.0,13.62,10.0,85.39
+3,SYN-015,Communications,High-Speed ADC/DAC,Taiwan,Tier-2,234,578.04,10,Yes,1.2,15.69,25.0,20.0,13.5,10.0,84.19
+4,SYN-029,Guidance,Power Management IC,Taiwan,Tier-2,377,22.51,7,Yes,4.9,26.69,16.67,20.0,8.87,10.0,82.23
+5,SYN-002,Radar,Mixed-Signal ASIC,Taiwan,Tier-2,212,1901.22,10,Yes,3.6,14.0,25.0,20.0,10.5,10.0,79.5
+6,SYN-034,Guidance,Power Management IC,Taiwan,Tier-3,236,48.18,9,Yes,4.5,15.85,22.22,20.0,9.38,10.0,77.44
+7,SYN-039,Unmanned Systems,Secure Microcontroller,China,Tier-3,273,262.26,10,Yes,6.3,18.69,25.0,20.0,7.12,3.33,74.15
+8,SYN-038,Electronic Warfare,Advanced Substrate,Taiwan,Tier-3,400,42.25,9,No,4.0,28.46,22.22,0.0,10.0,10.0,70.68
+9,SYN-016,Space Sensing,Radiation-Hardened FPGA,Taiwan,Tier-3,335,4207.1,10,No,3.5,23.46,25.0,0.0,10.62,10.0,69.09
+10,SYN-020,Space Sensing,High-Speed ADC/DAC,China,Tier-2,231,682.54,7,Yes,1.7,15.46,16.67,20.0,12.88,3.33,68.34
